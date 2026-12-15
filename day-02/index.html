@@ -1,1 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+div { 
+margin: auto;
+border: 2px solid pink;
+padding: 20px;
+}
+#result{
+background:#e6ffef;padding:15px;border-radius:8px;margin-top:20px;display:none
+}
+.square {
+border: 5px solid pink;
+}
+button{background:#1a3a8a;color:#fff;padding:12px 20px;border:none;border-radius:8px;font-size:16px;cursor:pointer;width:100%}
+  button:hover{background:#0a1a3a}
+</style>
+</head>
+<body>
 
+<div>
+  <h1 style="text-align:center;">Task</h1>
+  <h2 class="square">📝 Form To Fill </h2>
+  <p>Type your name and click "Show My Info".</p>
+
+  <form onsubmit="showOnSamePage(event)" id="myForm">
+    <label>Name:</label>
+    <input type="text" id="name" placeholder="e.g. Adeyinka" required>
+<br>
+<br>
+    <label>State:</label>
+    <input type="text" id="state" placeholder="e.g. Lagos" required>
+<br>
+<br>
+    <label>Favourite Food:</label>
+    <input type="text" id="favouritefood" placeholder="e.g. Jollof Rice" required>
+<br>
+<br>
+    <button type="submit">Show My Info</button>
+  </form>
+<br>
+</div>
+  
+  <div id="result" class>
+    <h3>Hello! 👋</h3>
+    <p><b>Name:</b> <span id="showName"></span></p>
+    <p><b>State:</b> <span id="showState"></span></p>
+    <p><b>Favourite Food:</b><span id="showFavourite Food"></span></p>
+    <button type="button" class="clear-btn" onclick="clearAll()">Clear & Enter Fresh Info🔄</button>
+    
+    
+  </div>
+
+<script>
+  function showOnSamePage(event){
+   // This prevents reload
+    event.preventDefault();
+
+    // Gets Users Info
+    var name = document.getElementById('name').value;
+    var state = document.getElementById('state').value;
+    var favouritefood = document.getElementById('favouritefood').value;
+  // Put in Info in Result Box
+    document.getElementById('showName').textContent = name;
+    document.getElementById('showState').textContent = state;
+    document.getElementById('showFavourite Food').textContent = favouritefood;
+ // Displays Result Box 
+    document.getElementById('result').style.display = 'block';
+  }
+  
+  function clearAll(){
+  // Clear all the inputs in the form
+  document.getElementById('myForm').reset();
+  
+  // Hide the result box again
+  document.getElementById('result').style.display = 'none';
+  
+  // Clear the old text inside result (so no old name remains)
+  document.getElementById('showName').textContent = "";
+  document.getElementById('showState').textContent = "";
+  document.getElementById('showFavourite Food').textContent ="";
+  document.getElementById('name').focus();
+  
+ }
+</script>
+
+</body>
+</html>
