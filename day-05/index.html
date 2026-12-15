@@ -1,1 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Day 5 Task</title>
+<style>
+table{
+max-width:100%;
+widtth:100%;
+margin:30px;
 
+}
+table, th, td{
+border: 1px solid black;
+border-collapse: collapse;
+}
+th, td{
+padding:15px;
+}
+section{
+max-width: 100%;
+margin: 30px auto;
+overflow-x:auto;
+}
+.up {
+ text-align:center;
+ }
+ .th-colour{
+ background-color:red;
+ }
+</style>
+</head>
+<body>
+<section>
+<table>
+<caption>My Weekly TimeTable</caption>
+<thead>
+<tr>
+<th scope="col" class="th-colour">Time</th>
+<th scope="col" class="th-colour">Monday</th>
+<th scope="col" class="th-colour">Tuesday</th>
+<th scope="col" class="th-colour">Wednesday</th>
+<th scope="col" class="th-colour">Thursday</th>
+<th scope="col" class="th-colour">Friday</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<th scope="row" class="th-colour">09:00-10:00</th>
+<td rowspan="2">Computer Science(Double Period)</td>
+<td>Mathematics</td>
+<td>English Language</td>
+<td>Physics</td>
+<td>History</td>
+</tr>
+<tr>
+<th scope="row" class="th-colour">10:00-11:00</th>
+<td>Biology</td>
+<td>Geography</td>
+<td>Chemistry</td>
+<td>Art & Design</td>
+</tr>
+<tr>
+<th scope="row" class="th-colour">11:00-11:30</th>
+<td colspan="5" class="up">Break</td>
+</tr>
+<tr>
+<th scope="row" class="th-colour">11:30-12:30</th>
+<td>Mathematics</td>
+<td>Physical Education</td>
+<td>Computer Science</td>
+<td>English Language</td>
+<td>Biology</td>
+</tr>
+<tr>
+<th scope="row" class="th-colour">12:30-01:30</th>
+<td>History</td>
+<td>Chemistry</td>
+<td>Physics</td>
+<td>Mathematics</td>
+<td>Music</td>
+</tr>
+</tbody>
+<tfoot>
+<tr>
+<td class="up" colspan="6">Class: SSS3 | Academic Year 2026</td>
+</tr>
+</tfoot>
+</table>
+</section>
+</body>
+</html>
